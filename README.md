@@ -24,7 +24,7 @@ Last packaged on 2026-11-23.
 ### Output
 - **Output Dimension:** `1`
 - **Output Consistency:** `Fixed`
-- **Interpretation:** Rank score of retention in an efflux-deficient (TolC-deleted) Escherichia coli strain, so it reflects uptake rather than escape from efflux, calibrated against the Ersilia reference library of 50K compounds. A score above 0.65 beats 99% of that library. Trained on 2879 retained compounds against 3528 non-retained.
+- **Interpretation:** Rank score of retention in an efflux-deficient (TolC-deleted) Escherichia coli strain, so it reflects uptake rather than escape from efflux. A score above 0.65 beats 99% of the 50K-compound Ersilia reference library. Trained on 2879 retained and 3528 non-retained compounds.
 
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
